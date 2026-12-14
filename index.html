@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tech Avaliação | Plaquinhas NFC + QR Code para Google e Instagram</title>
+<meta name="description" content="Plaquinhas de acrílico 3mm com impressão UV de alta precisão, NFC e QR Code. Mais avaliações no Google e mais seguidores no Instagram para o seu negócio.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#1f6bff">
+<!-- TROQUE "https://SEU-DOMINIO.com.br" PELO ENDEREÇO REAL DO SITE (aparece 5x neste arquivo + robots.txt + sitemap.xml) -->
+<link rel="canonical" href="https://SEU-DOMINIO.com.br/">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Tech Avaliação">
+<meta property="og:url" content="https://SEU-DOMINIO.com.br/">
+<meta property="og:title" content="Tech Avaliação | Plaquinhas NFC + QR Code">
+<meta property="og:description" content="Seu cliente aproxima o celular e sua marca cresce no Google e no Instagram.">
+<meta property="og:image" content="https://SEU-DOMINIO.com.br/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Plaquinha Tech Avaliação com QR Code e NFC para avaliações no Google">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://SEU-DOMINIO.com.br/img/og-image.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Tech Avaliação","url":"https://SEU-DOMINIO.com.br/","logo":"https://SEU-DOMINIO.com.br/img/logo.webp","description":"Plaquinhas de acrílico 3mm com NFC e QR Code para avaliações no Google, seguidores no Instagram e Pix.","sameAs":["https://www.instagram.com/tech.avaliacao/"],"contactPoint":{"@type":"ContactPoint","telephone":"+55-51-99225-6872","contactType":"sales","availableLanguage":"Portuguese"}}
+</script>
+<noscript><style>.rv{opacity:1!important;transform:none!important}</style></noscript>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f9ff; --bg2:#eaf1ff; --card:#ffffff; --line:rgba(31,90,210,.14);
+  --cyan:#0e9fe0; --blue:#1f6bff; --blue2:#0b3fd6; --txt:#0b1630; --mut:#55647f;
+  --grad:linear-gradient(135deg,#2ee6ff 0%,#2f8bff 50%,#1d4dff 100%);
+  --r:22px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:Manrope,system-ui,sans-serif;line-height:1.55;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:Unbounded,Manrope,sans-serif;line-height:1.08;letter-spacing:-.02em}
+.wrap{width:min(1200px,92vw);margin:0 auto}
+.grad-txt{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow{display:inline-flex;align-items:center;gap:.6em;font-size:.78rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--cyan)}
+.eyebrow .bars{display:inline-flex;gap:3px;align-items:flex-end;height:14px}
+.eyebrow .bars i{width:4px;background:var(--grad);border-radius:2px;animation:bar 1.6s ease-in-out infinite}
+.eyebrow .bars i:nth-child(1){height:6px}.eyebrow .bars i:nth-child(2){height:10px;animation-delay:.15s}.eyebrow .bars i:nth-child(3){height:14px;animation-delay:.3s}
+@keyframes bar{50%{transform:scaleY(.45);transform-origin:bottom}}
+section{position:relative;padding:120px 0}
+.sec-head{max-width:760px;margin-bottom:56px}
+.sec-head h2{font-size:clamp(2rem,4.4vw,3.4rem);margin:.4em 0 .4em}
+.sec-head p{color:var(--mut);font-size:1.1rem}
+
+/* buttons */
+.btn{position:relative;display:inline-flex;align-items:center;gap:.6em;padding:16px 26px;border-radius:999px;font-weight:700;font-size:1rem;border:0;cursor:pointer;transition:transform .25s,box-shadow .25s;font-family:inherit;overflow:hidden}
+.btn-main{background:var(--grad);color:#fff;box-shadow:0 10px 40px -10px rgba(47,139,255,.8)}
+.btn-main::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 30%,rgba(255,255,255,.45) 50%,transparent 70%);transform:translateX(-100%);transition:transform .7s}
+.btn-main:hover::after{transform:translateX(100%)}
+.btn:hover{transform:translateY(-3px)}
+.btn-ghost{background:#fff;border:1px solid var(--line);color:var(--txt)}
+.btn-ghost:hover{border-color:var(--cyan)}
+.btn svg{width:20px;height:20px}
+
+/* progress + cursor glow */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--grad);z-index:100;box-shadow:0 0 12px var(--cyan)}
+#glow{position:fixed;width:520px;height:520px;border-radius:50%;pointer-events:none;z-index:0;background:radial-gradient(circle,rgba(34,140,255,.13),transparent 65%);transform:translate(-50%,-50%);transition:opacity .3s;left:-999px;top:-999px}
+
+/* nav */
+nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,backdrop-filter .3s,border-color .3s;border-bottom:1px solid transparent}
+nav.scrolled{background:rgba(255,255,255,.8);box-shadow:0 10px 30px -20px rgba(20,60,160,.4);backdrop-filter:blur(14px);border-color:var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.brand{display:flex;align-items:center;gap:12px;font-family:Unbounded;font-weight:700;font-size:1.05rem}
+.brand img{width:44px;height:44px;border-radius:50%}
+.brand span b{font-weight:800}.brand span{font-weight:500}
+.nav-links{display:flex;gap:34px;font-weight:600;font-size:.95rem;color:var(--mut)}
+.nav-links a{position:relative;transition:color .2s}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-6px;height:2px;width:0;background:var(--grad);transition:width .3s}
+.nav-links a:hover{color:var(--txt)}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:8px}.nav-links a:hover::after{width:100%}
+nav .btn{padding:12px 20px;font-size:.9rem}
+.burger{display:none;background:none;border:0;color:var(--txt);cursor:pointer}
+@media(max-width:900px){.nav-links{display:none}nav .btn-nav{display:none}.burger{display:block}
+  .nav-links.open{display:flex;position:absolute;top:78px;left:0;right:0;flex-direction:column;background:rgba(255,255,255,.98);padding:28px 6vw;gap:22px;border-bottom:1px solid var(--line)}}
+
+/* hero */
+.hero{min-height:100vh;display:flex;align-items:center;padding:130px 0 80px;overflow:hidden}
+.hero-bg{position:absolute;inset:0;z-index:-1;overflow:hidden;mask-image:linear-gradient(#000 70%,transparent)}
+.hero-bg .orb{position:absolute;border-radius:50%;filter:blur(80px);opacity:.55;animation:orb 14s ease-in-out infinite}
+.orb.o1{width:520px;height:520px;background:#0b3fd6;top:-120px;right:-80px}
+.orb.o2{width:420px;height:420px;background:#0aa5d8;bottom:-160px;left:-120px;animation-delay:-5s}
+@keyframes orb{50%{transform:translate(40px,60px) scale(1.12)}}
+.grid-bg{position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(ellipse at 60% 40%,#000 10%,transparent 70%);opacity:.5}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(2.2rem,4.6vw,4rem);margin:22px 0 24px}
+.rotator{display:inline-block;position:relative;min-width:5ch}
+.rotator span{display:inline-block;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.08em;animation:wordin .6s cubic-bezier(.2,.8,.2,1)}
+@keyframes wordin{from{opacity:0;transform:translateY(60%) rotateX(-60deg);filter:blur(6px)}}
+.hero p.lead{font-size:1.18rem;color:var(--mut);max-width:540px;margin-bottom:36px}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:48px;background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:0 20px 50px -30px rgba(20,50,140,.35)}
+.stat{display:flex;flex-direction:column;gap:12px;padding:20px 16px;min-width:0}
+.stat+.stat{border-left:1px solid var(--line)}
+.st-ic{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;color:var(--blue);background:linear-gradient(135deg,rgba(34,211,255,.16),rgba(31,107,255,.16))}
+.st-ic svg{width:20px;height:20px}
+.stat b{display:block;font-family:Unbounded,Manrope,sans-serif;font-size:.9rem;font-weight:700;line-height:1.25;text-wrap:balance}
+.stat small{display:block;color:var(--mut);font-size:.84rem;font-weight:500;line-height:1.35;margin-top:4px}
+@media(max-width:560px){.stats{grid-template-columns:1fr}.stat{flex-direction:row;align-items:center;gap:14px;padding:16px 18px}.stat+.stat{border-left:0;border-top:1px solid var(--line)}}
+
+.stage{position:relative;height:620px;perspective:1400px}
+.stack{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .2s ease-out}
+.plq{position:absolute;width:300px;border-radius:20px;overflow:hidden;box-shadow:0 40px 80px -20px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.08);transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.plq::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.28) 48%,transparent 60%);transform:translateX(-120%);animation:shine 5s ease-in-out infinite}
+@keyframes shine{0%,60%{transform:translateX(-120%)}85%,100%{transform:translateX(120%)}}
+.plq.p1{left:64%;top:50%;transform:translate(-50%,-50%) translateZ(80px);z-index:3;animation:float 6s ease-in-out infinite}
+.plq.p2{left:0;top:9%;transform:rotate(-8deg) translateZ(-20px) scale(.92);z-index:2}
+.plq.p3{right:2%;top:20%;transform:rotate(11deg) translateZ(-40px) scale(.82);z-index:2;opacity:.9}
+.plq.p1::after{animation-delay:1s}
+@keyframes float{50%{margin-top:-16px}}
+.waves{position:absolute;left:55%;top:50%;width:10px;height:10px;transform:translate(-50%,-50%);z-index:1;pointer-events:none}
+.waves i{position:absolute;left:50%;top:50%;width:300px;height:300px;margin:-150px;border:2px solid var(--cyan);border-radius:50%;opacity:0;animation:wave 3.6s ease-out infinite}
+.waves i:nth-child(2){animation-delay:1.2s}.waves i:nth-child(3){animation-delay:2.4s}
+@keyframes wave{0%{transform:scale(.6);opacity:.7}100%{transform:scale(2.3);opacity:0}}
+.chip-float{position:absolute;z-index:5;display:flex;align-items:center;gap:10px;padding:12px 16px;border-radius:16px;background:rgba(255,255,255,.88);backdrop-filter:blur(10px);border:1px solid var(--line);font-weight:700;font-size:.85rem;box-shadow:0 20px 40px -14px rgba(20,60,160,.35);animation:float 5s ease-in-out infinite}
+.chip-float .ic{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:var(--grad)}
+.chip-float small{display:block;color:var(--mut);font-weight:600;font-size:.72rem}
+.cf1{left:-10px;bottom:90px;animation-delay:-1s}.cf2{right:-10px;top:60px;animation-delay:-3s}
+.stars{color:#ffc83d;letter-spacing:1px}
+@media(max-width:960px){.hero .wrap{grid-template-columns:1fr}.stage{height:520px}.plq{width:240px}.cf1{left:0}.cf2{right:0}}
+@media(max-width:520px){.stage{height:440px}.plq{width:200px}}
+
+/* marquee */
+.marquee{padding:40px 0;border-block:1px solid var(--line);background:linear-gradient(180deg,var(--bg),var(--bg2));overflow:hidden}
+.track{display:flex;gap:22px;width:max-content;animation:scroll 48s linear infinite}
+.marquee:hover .track{animation-play-state:paused}
+.track img{height:230px;width:auto;border-radius:14px;transition:transform .4s;cursor:pointer}
+.track img:hover{transform:scale(1.06) rotate(-1.5deg)}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* how */
+.how .wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.steps{display:flex;flex-direction:column;gap:14px}
+.step{display:flex;gap:20px;padding:24px;border-radius:var(--r);border:1px solid var(--line);background:rgba(255,255,255,.015);cursor:pointer;transition:all .35s}
+.step .n{flex:none;width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font-family:Unbounded;font-weight:700;border:1px solid var(--line);color:var(--mut);transition:all .35s}
+.step h3{font-size:1.15rem;margin-bottom:6px}.step p{color:var(--mut);font-size:.98rem}
+.step.active{background:linear-gradient(135deg,rgba(34,211,255,.09),rgba(31,107,255,.06));border-color:rgba(34,211,255,.45)}
+.step.active .n{background:var(--grad);color:#fff;border-color:transparent;box-shadow:0 0 30px -4px var(--blue)}
+.phone-box{position:relative;display:grid;place-items:center;height:600px}
+.phone{position:relative;width:280px;height:560px;border-radius:44px;background:#0a0f1c;border:10px solid #1a2236;box-shadow:0 50px 100px -30px rgba(0,0,0,.9),0 0 0 1px rgba(255,255,255,.06),0 0 80px -20px rgba(31,107,255,.5);overflow:hidden}
+.phone::before{content:"";position:absolute;top:10px;left:50%;transform:translateX(-50%);width:90px;height:24px;border-radius:20px;background:#000;z-index:3}
+.screen{position:absolute;inset:0;padding:56px 22px 22px;opacity:0;transform:scale(.94);transition:all .5s cubic-bezier(.2,.8,.2,1)}
+.screen.on{opacity:1;transform:none}
+.s1{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;text-align:center}
+.nfc-ring{position:relative;width:130px;height:130px;display:grid;place-items:center}
+.nfc-ring i{position:absolute;inset:0;border-radius:50%;border:2px solid var(--cyan);animation:wave 2.4s ease-out infinite}
+.nfc-ring i:nth-child(2){animation-delay:.8s}.nfc-ring i:nth-child(3){animation-delay:1.6s}
+.nfc-ring b{width:70px;height:70px;border-radius:50%;background:var(--grad);display:grid;place-items:center;box-shadow:0 0 40px var(--blue)}
+.s1 h4,.s2 h4,.s3 h4{font-family:Unbounded;font-size:1rem}
+.s1 p{color:var(--mut);font-size:.85rem}
+.s2{background:#fff;color:#202124}
+.g-head{display:flex;align-items:center;gap:10px;margin-bottom:18px}
+.g-logo{font-family:Arial,sans-serif;font-weight:700;font-size:1.3rem}
+.g-logo span:nth-child(1){color:#4285f4}.g-logo span:nth-child(2){color:#ea4335}.g-logo span:nth-child(3){color:#fbbc05}.g-logo span:nth-child(4){color:#4285f4}.g-logo span:nth-child(5){color:#34a853}.g-logo span:nth-child(6){color:#ea4335}
+.biz{border-radius:16px;background:#f1f3f4;padding:16px;margin-bottom:16px}
+.biz b{display:block;font-size:1rem}.biz small{color:#5f6368}
+.rate{display:flex;justify-content:center;gap:6px;font-size:2rem;margin:18px 0}
+.rate span{color:#dadce0;transition:color .2s,transform .3s}
+.screen.on .rate span{animation:star .35s forwards}
+.screen.on .rate span:nth-child(1){animation-delay:.5s}.screen.on .rate span:nth-child(2){animation-delay:.7s}.screen.on .rate span:nth-child(3){animation-delay:.9s}.screen.on .rate span:nth-child(4){animation-delay:1.1s}.screen.on .rate span:nth-child(5){animation-delay:1.3s}
+@keyframes star{50%{transform:scale(1.4)}to{color:#fbbc05;transform:scale(1)}}
+.fake-txt{height:70px;border-radius:12px;border:1px solid #dadce0;padding:10px;font-size:.8rem;color:#5f6368;overflow:hidden}
+.screen.on .typing{display:inline-block;overflow:hidden;white-space:nowrap;width:0;animation:type 2s steps(30) 1.6s forwards;vertical-align:bottom}
+@keyframes type{to{width:100%}}
+.g-btn{margin-top:14px;background:#1a73e8;color:#fff;text-align:center;padding:12px;border-radius:24px;font-weight:700;font-size:.9rem}
+.s3{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:18px}
+.big-num{font-family:Unbounded;font-size:3.4rem;font-weight:800}
+.s3 .bars-up{display:flex;gap:10px;align-items:flex-end;height:120px}
+.s3 .bars-up i{width:36px;border-radius:8px;background:var(--grad);height:10%;transition:height 1s cubic-bezier(.2,.8,.2,1)}
+.screen.on .bars-up i:nth-child(1){height:40%}.screen.on .bars-up i:nth-child(2){height:65%;transition-delay:.15s}.screen.on .bars-up i:nth-child(3){height:100%;transition-delay:.3s}
+.s3 p{color:var(--mut);font-size:.85rem}
+@media(max-width:900px){.how .wrap{grid-template-columns:1fr}.phone-box{height:auto;padding:20px 0}}
+
+/* features */
+.feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.feat{position:relative;padding:34px 30px;border-radius:var(--r);background:var(--card);border:1px solid var(--line);overflow:hidden;transition:transform .4s,border-color .4s}
+.feat::before{content:"";position:absolute;inset:0;background:radial-gradient(400px circle at var(--mx,50%) var(--my,50%),rgba(34,211,255,.12),transparent 40%);opacity:0;transition:opacity .3s}
+.feat:hover::before{opacity:1}
+.feat:hover{transform:translateY(-6px);border-color:rgba(34,211,255,.35)}
+.feat .ic{width:54px;height:54px;border-radius:16px;background:linear-gradient(135deg,rgba(34,211,255,.18),rgba(31,107,255,.18));border:1px solid rgba(34,211,255,.3);display:grid;place-items:center;margin-bottom:22px;color:var(--cyan)}
+.feat .ic svg{width:26px;height:26px}
+.feat h3{font-size:1.15rem;margin-bottom:10px}
+.feat p{color:var(--mut);font-size:.97rem}
+.feat.hl{grid-column:span 2;background:linear-gradient(135deg,#1f6bff,#0b3fd6 70%);color:#fff;display:flex;gap:30px;align-items:center}
+.feat.wide{grid-column:span 3;display:flex;gap:24px;align-items:center}.feat.wide .ic{margin:0;flex:none}
+.feat.hl .big{font-family:Unbounded;font-size:clamp(4rem,9vw,7rem);font-weight:800;line-height:1}
+@media(max-width:900px){.feat-grid{grid-template-columns:1fr}.feat.wide{grid-column:auto;flex-direction:column;align-items:flex-start}.feat.hl{grid-column:auto;flex-direction:column;align-items:flex-start}}
+
+/* gallery */
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:40px}
+.filters button{padding:11px 20px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--mut);font-weight:700;font-family:inherit;cursor:pointer;transition:all .25s;font-size:.92rem}
+.filters button:hover{color:var(--txt);border-color:var(--cyan)}
+.filters button.on{background:var(--grad);color:#fff;border-color:transparent}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.g-item{position:relative;border-radius:18px;overflow:hidden;cursor:pointer;background:var(--card);transform-style:preserve-3d;transition:transform .2s ease-out,opacity .4s,box-shadow .4s}
+.g-item img{width:100%;aspect-ratio:5/7;object-fit:cover;transition:transform .6s}
+.g-item:hover img{transform:scale(1.05)}
+.g-item:hover{box-shadow:0 30px 60px -20px rgba(31,107,255,.55)}
+.g-item .cap{position:absolute;inset:auto 0 0;padding:40px 16px 16px;background:linear-gradient(transparent,rgba(3,6,13,.92));transform:translateY(30%);opacity:0;transition:all .35s}
+.g-item:hover .cap{transform:none;opacity:1}
+.cap b{display:block;font-family:Unbounded;font-size:.95rem}.cap small{color:var(--cyan);font-weight:700;font-size:.78rem}
+.g-item.hide{display:none}
+.g-cta{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:14px;padding:26px;aspect-ratio:5/7;border:1px dashed rgba(34,211,255,.45);background:linear-gradient(135deg,rgba(34,211,255,.1),rgba(31,107,255,.08))}
+.g-cta h3{font-size:1.25rem}.g-cta p{color:var(--mut);font-size:.9rem}.g-cta .btn{padding:12px 18px;font-size:.88rem}
+.g-item.pop{animation:pop .5s cubic-bezier(.2,.8,.2,1) both}
+@keyframes pop{from{opacity:0;transform:translateY(30px) scale(.94)}}
+@media(max-width:1000px){.gallery{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:700px){.gallery{grid-template-columns:repeat(2,1fr);gap:12px}.g-item .cap{opacity:1;transform:none;padding:30px 10px 10px}.cap b{font-size:.8rem}}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:200;background:rgba(10,25,60,.55);backdrop-filter:blur(10px);display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .3s;padding:20px}
+.lb.open{opacity:1;pointer-events:auto}
+.lb-box{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center;max-width:960px;width:100%;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:30px;transform:scale(.92) translateY(20px);transition:transform .4s cubic-bezier(.2,.8,.2,1);max-height:92vh;overflow:auto}
+.lb.open .lb-box{transform:none}
+.lb-box img{max-height:76vh;width:auto;border-radius:18px}
+.lb-box h3{font-size:1.6rem;margin:10px 0 14px}
+.lb-box ul{list-style:none;margin:20px 0 28px;display:grid;gap:10px;color:var(--mut)}
+.lb-box li::before{content:"✓";color:var(--cyan);font-weight:800;margin-right:10px}
+.lb-close{position:absolute;top:22px;right:26px;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:#fff;font-size:1.4rem;cursor:pointer}
+.lb-nav{display:flex;gap:10px;margin-top:14px}
+.lb-nav button{flex:1;padding:10px;border-radius:12px;border:1px solid var(--line);background:transparent;color:var(--mut);cursor:pointer;font-family:inherit;font-weight:700}
+@media(max-width:760px){.lb-box{grid-template-columns:1fr;gap:20px;padding:20px}.lb-box img{max-height:46vh;margin:0 auto}}
+
+/* audience */
+.aud{overflow:hidden;text-align:center}
+.aud h2{font-size:clamp(2.2rem,6vw,5rem);margin:16px auto 50px;max-width:1000px}
+.chips{display:flex;gap:14px;width:max-content;animation:scroll 40s linear infinite;margin-bottom:14px}
+.chips.rev{animation-direction:reverse}
+.chips span{padding:16px 26px;border-radius:999px;border:1px solid var(--line);background:#fff;font-weight:700;white-space:nowrap;font-size:1.05rem}
+.chips span:nth-child(3n){background:linear-gradient(135deg,rgba(34,211,255,.12),rgba(31,107,255,.12));border-color:rgba(34,211,255,.3)}
+
+/* order */
+.order .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:start}
+.order-info ul{list-style:none;display:grid;gap:16px;margin-top:30px}
+.order-info li{display:flex;gap:14px;align-items:center;color:var(--mut);font-weight:600}
+.order-info li b{width:40px;height:40px;flex:none;border-radius:12px;display:grid;place-items:center;background:rgba(34,211,255,.1);color:var(--cyan);font-family:Unbounded}
+form.card{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:36px;display:grid;gap:18px;position:relative;overflow:hidden}
+form.card::before{content:"";position:absolute;top:-1px;left:10%;right:10%;height:2px;background:var(--grad);filter:blur(1px)}
+label{display:grid;gap:8px;font-weight:700;font-size:.9rem}
+input,select,textarea{width:100%;padding:15px 16px;border-radius:14px;border:1px solid var(--line);background:#f6f9ff;color:var(--txt);font-family:inherit;font-size:1rem;transition:border-color .2s,box-shadow .2s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--cyan);box-shadow:0 0 0 4px rgba(34,211,255,.12)}
+.opt-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.opt-row input{position:absolute;opacity:0;width:1px;height:1px}
+.opt-row input:focus-visible+span{outline:3px solid var(--cyan);outline-offset:2px}
+.opt-row label span{display:block;text-align:center;padding:14px 8px;border-radius:14px;border:1px solid var(--line);cursor:pointer;transition:all .2s;font-size:.9rem}
+.opt-row input:checked+span{background:var(--grad);border-color:transparent;color:#fff}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form .btn{justify-content:center;width:100%;margin-top:6px}
+fieldset{border:0;min-width:0}legend{font-weight:700;font-size:.9rem;margin-bottom:8px}
+.step:focus-visible{outline-offset:2px}
+form .note{text-align:center;color:var(--mut);font-size:.82rem}
+@media(max-width:900px){.order .wrap{grid-template-columns:1fr}.two{grid-template-columns:1fr}form.card{padding:24px}}
+
+/* faq */
+.faq-list{max-width:860px;display:grid;gap:12px}
+.qa{border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.015);overflow:hidden;transition:border-color .3s}
+.qa.open{border-color:rgba(34,211,255,.4)}
+.qa button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 24px;background:none;border:0;color:var(--txt);font-family:inherit;font-weight:700;font-size:1.05rem;text-align:left;cursor:pointer}
+.qa button i{flex:none;width:30px;height:30px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-style:normal;transition:transform .3s,background .3s}
+.qa.open button i{transform:rotate(45deg);background:var(--grad);border-color:transparent}
+.qa .ans{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s}
+.qa.open .ans{grid-template-rows:1fr}
+.qa .ans>div{overflow:hidden}
+.qa .ans p{padding:0 24px 22px;color:var(--mut)}
+
+/* cta + footer */
+.cta-final{text-align:center;padding:140px 0}
+.cta-final .box{position:relative;border-radius:36px;padding:90px 30px;background:radial-gradient(ellipse at top,#1d4dff55,transparent 60%),var(--bg2);border:1px solid var(--line);overflow:hidden}
+.cta-final h2{font-size:clamp(2rem,5vw,4rem);margin:16px auto 22px;max-width:850px}
+.cta-final p{color:var(--mut);margin-bottom:34px;font-size:1.1rem}
+footer{border-top:1px solid var(--line);padding:40px 0;color:var(--mut);font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer a:hover{color:var(--cyan)}
+.fab{position:fixed;right:22px;bottom:22px;z-index:60;width:62px;height:62px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 14px 34px -8px rgba(37,211,102,.7);transition:transform .3s}
+.fab:hover{transform:scale(1.1)}
+.fab::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25d366;animation:wave 2.4s ease-out infinite}
+.fab svg{width:32px;height:32px;fill:#fff}
+
+/* reveal */
+
+/* plaquinha google 3D */
+.p3d{background:linear-gradient(180deg,var(--bg2),var(--bg))}
+.p3d .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:64px;align-items:center}
+.p3d-img{position:relative;border-radius:32px;overflow:hidden;box-shadow:0 40px 90px -30px rgba(11,63,214,.45);transform:perspective(1200px) rotateY(var(--ry,0deg)) rotateX(var(--rx,0deg));transition:transform .25s ease-out}
+.p3d-img img{width:100%;height:auto}
+.p3d-img::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 35%,rgba(255,255,255,.28) 50%,transparent 65%);transform:translateX(-120%);animation:shine 5s ease-in-out infinite}
+.p3d-badge{position:absolute;top:18px;left:18px;z-index:2;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.92);font-weight:800;font-size:.8rem;letter-spacing:.06em;color:var(--blue2);box-shadow:0 8px 24px -8px rgba(0,0,0,.35)}
+.p3d h2{font-size:clamp(2rem,4.2vw,3.2rem);margin:.4em 0 .5em}
+.p3d .lead{color:var(--mut);font-size:1.1rem;margin-bottom:26px}
+.p3d-vers{display:flex;gap:12px;margin-bottom:26px;flex-wrap:wrap}
+.p3d-v{display:flex;align-items:center;gap:10px;padding:12px 18px;border-radius:16px;background:var(--card);border:1px solid var(--line);font-weight:700}
+.p3d-v i{width:22px;height:22px;border-radius:7px;border:2px solid var(--line)}
+.p3d-v.w i{background:#fff}.p3d-v.b i{background:#111;border-color:#111}
+.p3d-fn{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:30px}
+.p3d-fn div{padding:20px;border-radius:var(--r);background:var(--card);border:1px solid var(--line)}
+.p3d-fn svg{width:28px;height:28px;color:var(--cyan);margin-bottom:10px}
+.p3d-fn h3{font-size:1rem;margin-bottom:6px}
+.p3d-fn p{color:var(--mut);font-size:.92rem}
+.p3d-list{list-style:none;margin-bottom:30px;display:grid;gap:8px}
+.p3d-list li{display:flex;gap:10px;align-items:flex-start}
+.p3d-list li::before{content:"✓";flex:none;width:22px;height:22px;border-radius:50%;background:var(--grad);color:#fff;font-size:.75rem;font-weight:800;display:grid;place-items:center;margin-top:2px}
+.p3d-pair{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.p3d-card{display:flex;flex-direction:column;gap:14px}
+.p3d-img{border-radius:24px;background:radial-gradient(120% 80% at 50% 30%,#fff 0%,#e6efff 60%,#d6e4ff 100%);border:1px solid var(--line);padding:46px 14px 18px}
+.g-item[data-tag="3d"]{background:radial-gradient(120% 80% at 50% 30%,#fff 0%,#e6efff 70%)}
+.p3d-badge.dark{background:rgba(17,17,17,.88);color:#fff}
+.p3d-cap{display:flex;flex-direction:column;gap:2px;padding:0 4px}
+.p3d-cap b{font-family:Unbounded,Manrope,sans-serif;font-size:1rem}
+.p3d-cap small{color:var(--mut);font-size:.88rem}
+.p3d-buy{margin-top:8px;font-weight:800;font-size:.92rem;color:var(--blue);transition:color .2s}
+.p3d-buy:hover{color:var(--cyan)}
+@media(max-width:520px){.p3d-pair{gap:12px}.p3d-badge{top:10px;left:10px;font-size:.66rem;padding:6px 10px}.p3d-cap small{font-size:.8rem}}
+@media(max-width:900px){.p3d .wrap{grid-template-columns:1fr;gap:40px}}
+@media(max-width:520px){.p3d-fn{grid-template-columns:1fr}}
+.rv{opacity:0;transform:translateY(40px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.1s}.rv.d2{transition-delay:.2s}.rv.d3{transition-delay:.3s}
+.split .w{display:inline-block;overflow:hidden;vertical-align:top}
+.split .w>span{display:inline-block;transform:translateY(105%);transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+.split.in .w>span{transform:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv,.split .w>span{opacity:1;transform:none}}
+/* tema claro */
+.orb.o1{background:#9cc0ff}.orb.o2{background:#8fe7ff}.hero-bg .orb{opacity:.6}
+.feat.hl p{color:rgba(255,255,255,.85)}.feat.hl .big{background:none;-webkit-text-fill-color:#fff;color:#fff}
+.feat{box-shadow:0 20px 40px -30px rgba(20,60,160,.35)}
+.step{background:#fff}
+.g-item{box-shadow:0 18px 40px -26px rgba(20,60,160,.5)}
+.lb-close{color:var(--txt)}
+.marquee{background:linear-gradient(180deg,#fff,var(--bg2))}
+.cta-final .box{background:radial-gradient(ellipse at top,#1f6bff33,transparent 60%),#fff}
+form.card{box-shadow:0 30px 60px -40px rgba(20,60,160,.45)}
+.qa{background:#fff}
+.plq{box-shadow:0 40px 70px -24px rgba(20,50,140,.55),0 0 0 1px rgba(10,30,80,.08)}
+#glow{background:radial-gradient(circle,rgba(31,107,255,.08),transparent 65%)}
+.fab{z-index:60}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<div id="glow"></div>
+
+<!-- NAV -->
+<nav id="nav">
+  <div class="wrap">
+    <a href="#inicio" class="brand"><img src="img/logo.webp" alt="Tech Avaliação" width="44" height="44"><span><b>Tech</b> Avaliação</span></a>
+    <div class="nav-links" id="links">
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#google-3d">Google 3D</a>
+      <a href="#diferenciais">Diferenciais</a>
+      <a href="#modelos">Modelos</a>
+      <a href="#duvidas">Dúvidas</a>
+    </div>
+    <a href="#pedido" class="btn btn-main btn-nav">Fazer pedido</a>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="links"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="inicio">
+  <div class="hero-bg"><div class="orb o1"></div><div class="orb o2"></div><div class="grid-bg"></div></div>
+  <div class="wrap">
+    <div>
+      <span class="eyebrow rv"><span class="bars"><i></i><i></i><i></i></span>NFC + QR Code · Acrílico 3mm</span>
+      <h1 class="rv d1">Um toque do cliente.<br>Sua marca no topo do <span class="rotator" id="rot"><span>Google</span></span></h1>
+      <p class="lead rv d2">Plaquinhas inteligentes de acrílico com impressão UV de alta precisão. O cliente aproxima o celular ou escaneia o QR Code e cai direto na sua avaliação ou no seu perfil. Mais estrelas, mais seguidores, mais confiança.</p>
+      <div class="hero-ctas rv d3">
+        <a href="#pedido" class="btn btn-main"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg>Quero minha plaquinha</a>
+        <a href="#modelos" class="btn btn-ghost">Ver modelos</a>
+      </div>
+      <div class="stats rv d3">
+        <div class="stat"><span class="st-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span><div><b>+<span class="count" data-to="100">100</span> clientes</b><small>satisfeitos</small></div></div>
+        <div class="stat"><span class="st-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></span><div><b><span class="count" data-to="6">6</span> meses</b><small>de garantia e assistência</small></div></div>
+        <div class="stat"><span class="st-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13.2 17 22l-5-3-5 3 1.5-8.8"/></svg></span><div><b>Melhor qualidade</b><small>e assistência do mercado</small></div></div>
+      </div>
+    </div>
+    <div class="stage rv d2" id="stage">
+      <div class="waves"><i></i><i></i><i></i></div>
+      <div class="stack" id="stack">
+        <img class="plq p2" src="img/google-branca.webp" alt="Plaquinha Google branca" width="800" height="1120">
+        <img class="plq p1" src="img/google-preta.webp" alt="Plaquinha Google preta" width="800" height="1120" fetchpriority="high">
+      </div>
+      <div class="chip-float cf1"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="#fff"><path d="m12 2 3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg></span><div><span class="stars">★★★★★</span><small>Nova avaliação recebida</small></div></div>
+      <div class="chip-float cf2"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><path d="M6 8a8 8 0 0 1 0 8M10 6a12 12 0 0 1 0 12M14 4a16 16 0 0 1 0 16"/></svg></span><div>Aproximou, abriu<small>sem app, sem bateria</small></div></div>
+    </div>
+  </div>
+</header>
+
+<!-- MARQUEE -->
+<div class="marquee"><div class="track" id="track"></div></div>
+
+<!-- COMO FUNCIONA -->
+<section class="how" id="como-funciona">
+  <div class="wrap">
+    <div>
+      <div class="sec-head">
+        <span class="eyebrow rv"><span class="bars"><i></i><i></i><i></i></span>Como funciona</span>
+        <h2 class="split">Do balcão para o Google em segundos</h2>
+        <p class="rv">Sem aplicativo, sem bateria, sem complicação. Seu cliente só precisa do celular.</p>
+      </div>
+      <div class="steps" id="steps">
+        <div class="step active rv" data-s="0"><span class="n">01</span><div><h3>Aproxima ou escaneia</h3><p>O cliente encosta o celular na plaquinha (NFC) ou aponta a câmera para o QR Code.</p></div></div>
+        <div class="step rv d1" data-s="1"><span class="n">02</span><div><h3>Cai direto no lugar certo</h3><p>Abre na hora a sua página de avaliação do Google ou o seu perfil do Instagram.</p></div></div>
+        <div class="step rv d2" data-s="2"><span class="n">03</span><div><h3>Seu negócio cresce</h3><p>Mais estrelas e seguidores aumentam sua reputação e trazem novos clientes.</p></div></div>
+      </div>
+    </div>
+    <div class="phone-box rv">
+      <div class="phone" aria-hidden="true">
+        <div class="screen s1 on">
+          <div class="nfc-ring"><i></i><i></i><i></i><b><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2"><path d="M6 8a8 8 0 0 1 0 8M10 6a12 12 0 0 1 0 12M14 4a16 16 0 0 1 0 16"/></svg></b></div>
+          <h4>Aproxime seu celular</h4>
+          <p>ou escaneie o QR Code<br>da plaquinha</p>
+        </div>
+        <div class="screen s2">
+          <div class="g-head"><span class="g-logo"><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span></div>
+          <div class="biz"><b>Seu Negócio</b><small>Avaliar no Google</small></div>
+          <div class="rate"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+          <div class="fake-txt"><span class="typing">Atendimento excelente! Recomendo 👏</span></div>
+          <div class="g-btn">Postar avaliação</div>
+        </div>
+        <div class="screen s3">
+          <div class="bars-up"><i></i><i></i><i></i></div>
+          <div class="big-num grad-txt">+<span id="grow">0</span></div>
+          <h4>avaliações no mês</h4>
+          <p>Reputação que trabalha por você,<br>24 horas por dia.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PLAQUINHA GOOGLE 3D -->
+<section class="p3d" id="google-3d">
+  <div class="wrap">
+    <div class="p3d-pair">
+      <div class="p3d-card rv">
+        <div class="p3d-img"><span class="p3d-badge">BRANCA · 3D</span><img src="img/google-3d-branca.webp" alt="Plaquinha Google 3D branca com QR Code e NFC" width="640" height="896" loading="lazy"></div>
+        <div class="p3d-cap"><b>Google 3D Branca</b><small>Clara e clean, destaca em balcões escuros</small><a class="p3d-buy" id="p3dBranca" target="_blank" rel="noopener" href="#pedido">Pedir a branca →</a></div>
+      </div>
+      <div class="p3d-card rv d1">
+        <div class="p3d-img"><span class="p3d-badge dark">PRETA · 3D</span><img src="img/google-3d-preta.webp" alt="Plaquinha Google 3D preta com QR Code e NFC" width="640" height="896" loading="lazy"></div>
+        <div class="p3d-cap"><b>Google 3D Preta</b><small>Sofisticada, combina com qualquer ambiente</small><a class="p3d-buy" id="p3dPreta" target="_blank" rel="noopener" href="#pedido">Pedir a preta →</a></div>
+      </div>
+    </div>
+    <div>
+      <span class="eyebrow rv"><span class="bars"><i></i><i></i><i></i></span>Plaquinha Google 3D</span>
+      <h2 class="split">O Google em relevo, direto no seu balcão</h2>
+      <p class="lead rv">Nossa plaquinha Google com logo e estrelas em 3D, em duas versões: branca e preta. Chama atenção de longe, combina com qualquer ambiente e leva o cliente direto para a sua página de avaliações.</p>
+      <div class="p3d-fn rv d1">
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 20h4v-3"/></svg><h3>QR Code</h3><p>Aponte a câmera e pronto. Funciona em qualquer celular.</p></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 8a8 8 0 0 1 0 8M10 6a12 12 0 0 1 0 12M14 4a16 16 0 0 1 0 16"/></svg><h3>NFC</h3><p>Basta aproximar o celular. Sem app, sem digitar nada.</p></div>
+      </div>
+      <ul class="p3d-list rv d1">
+        <li>Logo Google e 5 estrelas em relevo 3D</li>
+        <li>Base de apoio para ficar em pé no balcão ou na mesa</li>
+        <li>Configurada com o link de avaliação do seu negócio</li>
+      </ul>
+      <a class="btn btn-main rv d2" id="p3dCta" target="_blank" rel="noopener" href="#pedido"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.2Z"/></svg>Quero a minha Google 3D</a>
+    </div>
+  </div>
+</section>
+
+<!-- DIFERENCIAIS -->
+<section id="diferenciais" style="background:linear-gradient(180deg,var(--bg),var(--bg2))">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow rv"><span class="bars"><i></i><i></i><i></i></span>Diferenciais</span>
+      <h2 class="split">Qualidade que você vê. Atendimento que você sente.</h2>
+      <p class="rv">Cada plaquinha é feita para durar e para representar a sua marca com o acabamento que ela merece.</p>
+    </div>
+    <div class="feat-grid">
+      <div class="feat hl rv"><div class="big grad-txt">6</div><div><h3>Meses de assistência após a compra</h3><p>Se precisar trocar o link, ajustar a configuração ou tirar qualquer dúvida, a gente resolve com você. Atendimento próximo, do pedido ao pós-venda.</p></div></div>
+      <div class="feat rv d1"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M4 8h16"/></svg></div><h3>Acrílico 3mm</h3><p>Placa resistente, com acabamento brilhante e cara de produto premium no seu balcão.</p></div>
+      <div class="feat rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg></div><h3>Impressão UV de alta precisão</h3><p>Cores vivas, detalhes nítidos e durabilidade. Sua identidade visual reproduzida com fidelidade.</p></div>
+      <div class="feat rv d1"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 8a8 8 0 0 1 0 8M10 6a12 12 0 0 1 0 12M14 4a16 16 0 0 1 0 16"/></svg></div><h3>NFC + QR Code</h3><p>Duas formas de acesso na mesma plaquinha. Funciona em qualquer celular moderno.</p></div>
+      <div class="feat rv d2"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg></div><h3>100% personalizada</h3><p>Com a sua logo, suas cores e o estilo do seu negócio. Ou escolha um modelo pronto.</p></div>
+      <div class="feat wide rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16M12 4v16"/><circle cx="12" cy="12" r="9"/></svg></div><div><h3>Google, Instagram e Pix</h3><p>Avaliação, perfil ou pagamento. Uma plaquinha para cada objetivo, ou tudo em uma só.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- MODELOS -->
+<section id="modelos">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow rv"><span class="bars"><i></i><i></i><i></i></span>Portfólio</span>
+      <h2 class="split">Feitas com a cara do seu negócio</h2>
+      <p class="rv">Toque em uma plaquinha para ver os detalhes e pedir uma igual, com a sua marca.</p>
+    </div>
+    <div class="filters rv" id="filters">
+      <button class="on" data-f="all">Todas</button>
+      <button data-f="google">Google</button>
+      <button data-f="instagram">Instagram</button>
+      <button data-f="personalizada">Personalizadas</button>
+      <button data-f="3d">3D</button>
+    </div>
+    <div class="gallery" id="gallery"></div>
+  </div>
+</section>
+
+<!-- PARA QUEM -->
+<section class="aud">
+  <span class="eyebrow rv"><span class="bars"><i></i><i></i><i></i></span>Para quem é</span>
+  <h2 class="split">Tem porta aberta? Tem lugar para uma plaquinha.</h2>
+  <div class="chips" id="chips1"></div>
+  <div class="chips rev" id="chips2"></div>
+</section>
+
+<!-- PEDIDO -->
+<section class="order" id="pedido">
+  <div class="wrap">
+    <div class="order-info">
+      <div class="sec-head" style="margin-bottom:0">
+        <span class="eyebrow rv"><span class="bars"><i></i><i></i><i></i></span>Pedido</span>
+        <h2 class="split">Peça a sua em 1 minuto</h2>
+        <p class="rv">Preencha ao lado e continue no WhatsApp com a mensagem já pronta. É só conferir e enviar.</p>
+      </div>
+      <ul>
+        <li class="rv"><b>1</b>Conte qual plaquinha você quer</li>
+        <li class="rv d1"><b>2</b>Envie sua logo e o link de destino</li>
+        <li class="rv d2"><b>3</b>Aprove a arte e receba sua placa</li>
+      </ul>
+    </div>
+    <form class="card rv" id="form">
+      <label>Seu nome ou empresa<input name="nome" required placeholder="Ex.: Café da Praça"></label>
+      <fieldset><legend>Para onde a plaquinha vai levar?</legend>
+      <div class="opt-row">
+        <label><input type="radio" name="dest" value="Google" checked><span>Google</span></label>
+        <label><input type="radio" name="dest" value="Instagram"><span>Instagram</span></label>
+        <label><input type="radio" name="dest" value="Google + Pix"><span>Google + Pix</span></label>
+      </div></fieldset>
+      <div class="two">
+        <label>Modelo<select name="modelo" id="modelo">
+          <option>Personalizada com minha marca</option>
+          <option>Modelo pronto (preta)</option>
+          <option>Modelo pronto (branca)</option>
+        </select></label>
+        <label>Quantidade<input name="qtd" type="number" min="1" value="1"></label>
+      </div>
+      <label>Algo a mais? (opcional)<textarea name="obs" rows="3" placeholder="Cores, ramo do negócio, prazo..."></textarea></label>
+      <button class="btn btn-main" type="submit"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg>Continuar no WhatsApp</button>
+      <p class="note">A mensagem já vai preenchida. É só conferir e enviar.</p>
+    </form>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="duvidas" style="background:linear-gradient(180deg,var(--bg),var(--bg2))">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow rv"><span class="bars"><i></i><i></i><i></i></span>Dúvidas</span>
+      <h2 class="split">Perguntas frequentes</h2>
+    </div>
+    <div class="faq-list" id="faq"></div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-final">
+  <div class="wrap">
+    <div class="box rv">
+      <div class="waves" style="top:0"><i></i><i></i><i></i></div>
+      <span class="eyebrow"><span class="bars"><i></i><i></i><i></i></span>Tech Avaliação</span>
+      <h2>Cada cliente satisfeito pode virar uma <span class="grad-txt">estrela a mais</span></h2>
+      <p>Coloque sua reputação para trabalhar por você.</p>
+      <a href="#pedido" class="btn btn-main">Quero minha plaquinha</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a href="#inicio" class="brand"><img src="img/logo.webp" alt="" width="44" height="44" loading="lazy"><span><b>Tech</b> Avaliação</span></a>
+    <span>Plaquinhas NFC + QR Code em acrílico 3mm</span>
+    <span><a href="https://www.instagram.com/tech.avaliacao/" target="_blank" rel="noopener">Instagram @tech.avaliacao</a> · <a href="https://wa.me/5551992256872" target="_blank" rel="noopener">WhatsApp (51) 99225-6872</a> · © <span id="ano">2026</span></span>
+  </div>
+</footer>
+
+<a class="fab" id="fab" href="#" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3ZM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg></a>
+
+<!-- LIGHTBOX -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+  <button class="lb-close" id="lbClose" aria-label="Fechar">×</button>
+  <div class="lb-box">
+    <img id="lbImg" src="" alt="">
+    <div>
+      <span class="eyebrow" id="lbTag">Google</span>
+      <h3 id="lbTitle"></h3>
+      <p style="color:var(--mut)" id="lbDesc"></p>
+      <ul>
+        <li>Acrílico 3mm com acabamento brilhante</li>
+        <li>Impressão UV de alta precisão</li>
+        <li>NFC por aproximação + QR Code pela câmera</li>
+        <li>Assistência por até 6 meses após a compra</li>
+      </ul>
+      <a class="btn btn-main" id="lbCta" href="#" target="_blank" rel="noopener">Quero uma assim</a>
+      <div class="lb-nav"><button id="lbPrev">← Anterior</button><button id="lbNext">Próxima →</button></div>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ==== CONFIGURAÇÃO: coloque aqui o número do WhatsApp (DDI + DDD + número, só dígitos) ==== */
+const WHATSAPP = "5551992256872"; // ex.: "5511999999999"
+
+const wa = msg => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`;
+
+const items = [
+  {img:"trio-hair-google",  t:"Trio Hair · Google",       tag:"personalizada",    d:"Moldura dourada premium para salão de beleza, com área separada para QR Code e NFC."},
+  {img:"doffee",            t:"Dóffee · Google",          tag:"personalizada",    d:"Identidade de cafeteria em tons de rosa, com fotos do produto e chamada leve."},
+  {img:"arco-iris-brinquedos",t:"Arco-Íris Brinquedos · Google",tag:"personalizada",d:"Arte colorida e divertida que combina com a loja e chama atenção das famílias."},
+  {img:"vegas-venancio",    t:"Vegas Venâncio · Google",  tag:"personalizada",    d:"Fundo vinho com detalhes dourados e faixa de serviços no rodapé: restaurante, lancheria e conveniência."},
+  {img:"salao-pet-fran-braga",t:"Salão Pet Fran Braga · Instagram",tag:"personalizada",d:"Rosa vibrante e divertida, com os serviços do pet shop, endereço e WhatsApp na própria placa."},
+  {img:"bee-learners",      t:"Bee Learners · Google",    tag:"personalizada",    d:"Escola de inglês com mascote ilustrado e tons de mel, leve e acolhedora."},
+  {img:"j-instagram",       t:"J · Instagram",            tag:"personalizada", d:"Minimalista em preto com moldura iluminada, monograma e QR Code em destaque."},
+  {img:"servifreios",       t:"Servifreios · Google",     tag:"personalizada",    d:"Visual limpo e institucional para oficina, destacando QR Code e aproximação."},
+  {img:"credito-real",      t:"Crédito Real Imóveis · Google",tag:"personalizada",d:"Fundo escuro e elegante com as cores da imobiliária."},
+  {img:"livraria-7-setembro",t:"Livraria 7 de Setembro · Google",tag:"personalizada",d:"Personalizada com o universo da papelaria e os diferenciais da loja."},
+  {img:"arco-iris-shop",    t:"Arco-Íris Shop · Google",  tag:"personalizada",    d:"Utilidades domésticas com faixa de benefícios no rodapé."},
+  {img:"hqz-vintage",       t:"HQZ Vintage · Google + Pix",tag:"personalizada",      d:"Duas funções em uma placa: avaliação no Google e pagamento via Pix, em estilo clássico."},
+  {img:"miguel-becker",     t:"Miguel Becker Antiques · Google + Pix",tag:"personalizada",d:"Arte de antiquário com ilustrações e dois QR Codes: avaliação e Pix."},
+  {img:"trio-hair-instagram",t:"Trio Hair · Instagram",   tag:"personalizada", d:"Plaquinha para ganhar seguidores, combinando com a placa de avaliação do salão."},
+  {img:"instagram-branca",  t:"Instagram · Modelo pronto",tag:"instagram",d:"Modelo pronto, limpo e versátil, para levar clientes ao seu perfil."},
+  {img:"google-3d-branca",t:"Google 3D branca",tag:"3d",d:"Logo e estrelas em relevo 3D sobre fundo branco, com QR Code e NFC."},
+  {img:"google-3d-preta",t:"Google 3D preta",tag:"3d",d:"Logo e estrelas em relevo 3D sobre fundo preto, com QR Code e NFC."},
+  {img:"google-preta",      t:"Google preta · Modelo pronto",tag:"google",d:"Modelo pronto em fundo preto, sofisticado e combina com qualquer ambiente."},
+  {img:"google-branca",     t:"Google branca · Modelo pronto",tag:"google",d:"Modelo pronto em fundo branco, claro e direto ao ponto."},
+  {img:"google-tech-branca",t:"Google Tech · Modelo pronto",tag:"google",d:"Modelo pronto com áreas separadas para escanear e aproximar, e onda colorida no rodapé."},
+  {img:"instagram-tech-branca",t:"Instagram Tech · Modelo pronto",tag:"instagram",d:"Modelo pronto para seguidores, com áreas de QR Code e aproximação e onda nas cores do Instagram."},
+];
+const tagName = t => ({google:"Google",instagram:"Instagram",personalizada:"Personalizada","3d":"Google 3D"})[t]||"Google";
+const src = it => `img/${it.img}.${it.ext||"webp"}`;
+
+/* nav, progress, glow */
+const nav=document.getElementById('nav'),prog=document.getElementById('progress'),glow=document.getElementById('glow');
+addEventListener('scroll',()=>{nav.classList.toggle('scrolled',scrollY>30);prog.style.width=(scrollY/(document.documentElement.scrollHeight-innerHeight)*100)+'%'},{passive:true});
+addEventListener('pointermove',e=>{glow.style.left=e.clientX+'px';glow.style.top=e.clientY+'px'},{passive:true});
+const burger=document.getElementById('burger');burger.onclick=()=>burger.setAttribute('aria-expanded',document.getElementById('links').classList.toggle('open'));
+document.querySelectorAll('#links a').forEach(a=>a.onclick=()=>document.getElementById('links').classList.remove('open'));
+
+/* WhatsApp links */
+document.getElementById('p3dCta').href=wa("Olá! Vi no site a plaquinha Google 3D (QR Code + NFC) e quero saber mais. Prefiro a versão: (branca / preta)");
+document.getElementById('p3dBranca').href=wa("Olá! Vi no site a plaquinha Google 3D BRANCA (QR Code + NFC) e quero uma.");
+document.getElementById('p3dPreta').href=wa("Olá! Vi no site a plaquinha Google 3D PRETA (QR Code + NFC) e quero uma.");
+if(!matchMedia('(hover:none)').matches)document.querySelectorAll('.p3d-img').forEach(b=>{
+b.addEventListener('mousemove',e=>{const r=b.getBoundingClientRect();b.style.setProperty('--ry',((e.clientX-r.left)/r.width-.5)*14+'deg');b.style.setProperty('--rx',-((e.clientY-r.top)/r.height-.5)*14+'deg')});
+b.addEventListener('mouseleave',()=>{b.style.setProperty('--ry','0deg');b.style.setProperty('--rx','0deg')})});
+document.getElementById('fab').href=wa("Olá! Vim pelo site da Tech Avaliação e quero saber mais sobre as plaquinhas.");
+
+document.getElementById('ano').textContent=new Date().getFullYear();
+
+/* hero word rotator */
+const words=["Google","Instagram","bairro"];let wi=0;const rot=document.getElementById('rot');
+setInterval(()=>{wi=(wi+1)%words.length;rot.innerHTML=`<span>${words[wi]}</span>`},2400);
+
+/* hero 3D tilt */
+const stage=document.getElementById('stage'),stack=document.getElementById('stack');
+stage.addEventListener('pointermove',e=>{const r=stage.getBoundingClientRect();const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;stack.style.transform=`rotateY(${x*22}deg) rotateX(${-y*18}deg)`});
+stage.addEventListener('pointerleave',()=>stack.style.transform='');
+
+/* marquee */
+const track=document.getElementById('track');
+const imgs=items.map(i=>`<img src="${src(i)}" alt="${i.t}" width="164" height="230" loading="lazy" data-i="${items.indexOf(i)}">`).join('');
+track.innerHTML=imgs+imgs;
+track.addEventListener('click',e=>{if(e.target.dataset.i)openLb(+e.target.dataset.i)});
+
+/* gallery */
+const gal=document.getElementById('gallery');
+gal.innerHTML=items.map((it,i)=>`<div class="g-item rv" data-tag="${it.tag}" data-i="${i}" role="button" tabindex="0" aria-label="Ver detalhes: ${it.t}"><img src="${src(it)}" alt="${it.t}" width="800" height="1120" loading="lazy"><div class="cap"><small>${tagName(it.tag)}</small><b>${it.t.split(' · ')[0]}</b></div></div>`).join('')+`<a href="#pedido" class="g-item g-cta rv" data-tag="google instagram personalizada 3d" data-cta="1"><span class="eyebrow">Sua vez</span><h3>Sua marca aqui</h3><p>Criamos a arte da sua plaquinha com a sua identidade visual.</p><span class="btn btn-main">Criar a minha</span></a>`;
+let visible=items.map((_,i)=>i);
+document.getElementById('filters').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  document.querySelectorAll('#filters button').forEach(x=>x.classList.toggle('on',x===b));
+  const f=b.dataset.f;visible=[];
+  gal.querySelectorAll('.g-item').forEach((el,k)=>{const show=f==='all'||el.dataset.tag.split(' ').includes(f);el.classList.toggle('hide',!show);el.classList.remove('pop');if(show){if(!el.dataset.cta)visible.push(+el.dataset.i);void el.offsetWidth;el.style.animationDelay=(visible.length*0.05)+'s';el.classList.add('pop','in')}});
+});
+gal.querySelectorAll('.g-item:not(.g-cta)').forEach(el=>{
+  el.addEventListener('pointermove',e=>{if(matchMedia('(hover:none)').matches)return;const r=el.getBoundingClientRect();const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform=`perspective(800px) rotateY(${x*14}deg) rotateX(${-y*14}deg) translateY(-6px)`});
+  el.addEventListener('pointerleave',()=>el.style.transform='');
+  el.addEventListener('click',()=>openLb(+el.dataset.i));
+  el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLb(+el.dataset.i)}});
+});
+
+/* lightbox */
+const lb=document.getElementById('lb');let cur=0,lastFocus=null;
+function openLb(i){cur=i;const it=items[i];
+  document.getElementById('lbImg').src=src(it);document.getElementById('lbImg').alt=it.t;
+  document.getElementById('lbTitle').textContent=it.t;document.getElementById('lbDesc').textContent=it.d;
+  document.getElementById('lbTag').textContent=it.tag==='personalizada'?'Personalizada · '+(it.t.split(' · ')[1]||''):tagName(it.tag)+' · Modelo pronto';
+  document.getElementById('lbCta').href=wa(`Olá! Vi no site a plaquinha "${it.t}" e quero uma assim${it.tag==='personalizada'?' com a minha marca':''}.`);
+  if(!lb.classList.contains('open'))lastFocus=document.activeElement;lb.classList.add('open');document.body.style.overflow='hidden';document.getElementById('lbClose').focus()}
+function closeLb(){lb.classList.remove('open');document.body.style.overflow='';lastFocus&&lastFocus.focus()}
+function step(d){const list=visible.length?visible:items.map((_,i)=>i);let k=list.indexOf(cur);k=(k+d+list.length)%list.length;openLb(list[k])}
+document.getElementById('lbClose').onclick=closeLb;lb.onclick=e=>{if(e.target===lb)closeLb()};
+document.getElementById('lbPrev').onclick=()=>step(-1);document.getElementById('lbNext').onclick=()=>step(1);
+addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')closeLb();if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+
+/* how it works auto steps */
+const stepsEl=[...document.querySelectorAll('.step')],screens=[...document.querySelectorAll('.screen')];let si=0,stTimer;
+function setStep(i){si=i;stepsEl.forEach((s,k)=>s.classList.toggle('active',k===i));screens.forEach((s,k)=>s.classList.toggle('on',k===i));
+  if(i===2){clearInterval(window.growT);const g=document.getElementById('grow');let n=0;const t=window.growT=setInterval(()=>{n+=3;g.textContent=Math.min(n,87);if(n>=87)clearInterval(t)},25)}}
+function auto(){clearInterval(stTimer);stTimer=setInterval(()=>setStep((si+1)%3),4200)}
+stepsEl.forEach((s,k)=>{s.tabIndex=0;s.setAttribute('role','button');s.onclick=()=>{setStep(k);auto()};s.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();s.onclick()}}});auto();
+
+/* audience chips */
+const biz=["Restaurantes","Clínicas","Salões de beleza","Barbearias","Cafeterias","Lojas","Oficinas","Imobiliárias","Academias","Pet shops","Hotéis e pousadas","Consultórios","Padarias","Óticas","Livrarias","Estúdios","Farmácias","Hamburguerias"];
+const chip=a=>(a.map(x=>`<span>${x}</span>`).join('')).repeat(2);
+document.getElementById('chips1').innerHTML=chip(biz.slice(0,9));document.getElementById('chips2').innerHTML=chip(biz.slice(9));
+
+/* FAQ */
+const faq=[
+ ["Preciso baixar algum aplicativo?","Não. Em celulares com NFC basta aproximar. Em qualquer celular com câmera, é só apontar para o QR Code."],
+ ["Funciona em iPhone e Android?","Sim. O QR Code funciona em todos os celulares com câmera, e o NFC funciona nos modelos modernos de iPhone e Android."],
+ ["Posso colocar a minha marca?","Sim. A plaquinha é personalizada com a sua logo, as suas cores e o estilo do seu negócio. Também temos modelos prontos em preto e branco."],
+ ["Qual é o material?","Acrílico de 3mm com acabamento brilhante e impressão UV de alta precisão, que garante cores vivas e durabilidade."],
+ ["Tenho assistência depois da compra?","Sim. Todas as plaquinhas têm assistência por até 6 meses após a compra para ajustes de link, configuração e dúvidas."],
+ ["Posso ter Google, Instagram e Pix?","Pode. Fazemos plaquinhas para avaliação no Google, para seguir no Instagram e modelos com Pix, ou combinando funções na mesma placa."],
+ ["Como faço o pedido?","Preencha o formulário acima e continue no WhatsApp com a mensagem pronta. A gente cria a arte, você aprova e recebe sua plaquinha."]
+];
+document.getElementById('faq').innerHTML=faq.map(([q,a])=>`<div class="qa rv"><button aria-expanded="false">${q}<i aria-hidden="true">+</i></button><div class="ans"><div><p>${a}</p></div></div></div>`).join('');
+document.querySelectorAll('.qa button').forEach(b=>b.onclick=()=>{const q=b.parentElement,o=q.classList.contains('open');document.querySelectorAll('.qa').forEach(x=>{x.classList.remove('open');x.querySelector('button').setAttribute('aria-expanded','false')});if(!o){q.classList.add('open');b.setAttribute('aria-expanded','true')}});
+
+/* order form */
+document.querySelectorAll('input[name=dest]').forEach(r=>r.onchange=()=>{const m=document.getElementById('modelo');const v=r.value;m.innerHTML=v==='Google'?'<option>Personalizada com minha marca</option><option>Modelo pronto (preta)</option><option>Modelo pronto (branca)</option>':v==='Instagram'?'<option>Personalizada com minha marca</option><option>Modelo pronto (branca)</option>':'<option>Personalizada com minha marca</option>'});
+document.getElementById('form').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);
+  let msg=`Olá! Quero fazer um pedido de plaquinha Tech Avaliação.\n\n*Nome/Empresa:* ${f.get('nome')}\n*Destino:* ${f.get('dest')}\n*Modelo:* ${f.get('modelo')}\n*Quantidade:* ${f.get('qtd')}`;
+  if(f.get('obs'))msg+=`\n*Observações:* ${f.get('obs')}`;
+  const l=document.createElement('a');l.href=wa(msg);l.target='_blank';l.rel='noopener';document.body.appendChild(l);l.click();l.remove()});
+
+/* split headings into words */
+document.querySelectorAll('.split').forEach(h=>{h.setAttribute('aria-label',h.textContent);h.innerHTML=h.textContent.split(' ').map((w,i)=>`<span class="w"><span style="transition-delay:${i*.05}s">${w}</span></span>`).join(' ')});
+
+/* reveal + counters */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll?.('.count').forEach(c=>{const to=+c.dataset.to,t0=performance.now(),d=1400;const f=now=>{const k=Math.min(1,(now-t0)/d);c.textContent=Math.round(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)});
+  io.unobserve(e.target)}),{threshold:.15});
+document.querySelectorAll('.rv,.split').forEach(el=>io.observe(el));
+
+/* spotlight on feature cards */
+document.querySelectorAll('.feat').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',e.clientX-r.left+'px');c.style.setProperty('--my',e.clientY-r.top+'px')}));
+</script>
+</body>
+</html>
